@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Nigerian E-commerce Fraud Detector",
+  "version": "1.0",
+  "description": "A browser extension for detecting and flagging fraudulent Nigerian e-commerce websites and social media vendors",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "js/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["js/content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "ui/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}

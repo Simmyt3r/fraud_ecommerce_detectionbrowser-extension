@@ -1,0 +1,111 @@
+/* Popup CSS for Nigerian E-commerce Fraud Detector */
+body {
+    width: 300px;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.header h1 {
+    color: #2c3e50;
+    font-size: 18px;
+    margin: 0;
+}
+
+.content {
+    background-color: white;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+#trust-score-container {
+    text-align: center;
+    margin: 15px 0;
+}
+
+#trust-score {
+    font-size: 36px;
+    font-weight: bold;
+    color: #3498db;
+}
+
+#trust-score.high {
+    color: #27ae60;
+}
+
+#trust-score.medium {
+    color: #f39c12;
+}
+
+#trust-score.low {
+    color: #e74c3c;
+}
+
+#risk-indicators h2, 
+#recommendation h2,
+#report-section h2 {
+    color: #2c3e50;
+    font-size: 16px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+#flags-list {
+    padding-left: 20px;
+}
+
+#flags-list li {
+    margin: 5px 0;
+}
+
+#recommendation-text {
+    font-style: italic;
+    color: #7f8c8d;
+}
+
+#report-reason {
+    width: 100%;
+    height: 80px;
+    margin: 10px 0;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    resize: vertical;
+}
+
+#report-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#report-button:hover {
+    background-color: #2980b9;
+}
+
+.warning-message {
+    background-color: #ffeaa7;
+    border-left: 4px solid #fdcb6e;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.alert-message {
+    background-color: #e17055;
+    color: white;
+    border-left: 4px solid #d63031;
+    padding: 10px;
+    margin: 10px 0;
+    font-weight: bold;
+}

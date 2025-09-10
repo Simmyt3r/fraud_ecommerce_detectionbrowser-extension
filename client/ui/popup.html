@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nigerian E-commerce Fraud Detector</title>
+    <link rel="stylesheet" href="../css/popup.css">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <div class="header">
+        <h1>Fraud Detector</h1>
+    </div>
+    
+    <div class="content">
+        <div id="analysis-result">
+            <p>Analyzing current page...</p>
+        </div>
+        
+        <div id="trust-score-container">
+            <h2>Trust Score</h2>
+            <div id="trust-score">-</div>
+        </div>
+        
+        <div id="risk-indicators">
+            <h2>Risk Indicators</h2>
+            <ul id="flags-list">
+                <li>No analysis completed yet</li>
+            </ul>
+        </div>
+        
+        <div id="recommendation">
+            <h2>Recommendation</h2>
+            <p id="recommendation-text">-</p>
+        </div>
+        
+        <div id="report-section">
+            <h2>Report Suspicious Vendor</h2>
+            <textarea id="report-reason" placeholder="Describe why you think this vendor is suspicious..."></textarea>
+            <button id="report-button">Submit Report</button>
+        </div>
+    </div>
+    
+    <script src="../js/popup.js"></script>
+</body>
+</html>
